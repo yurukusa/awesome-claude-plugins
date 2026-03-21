@@ -274,6 +274,7 @@ Last updated: 2026-01-22 08:40 UTC
 | [enterprise-security-reviewer](https://github.com/ccplugins/awesome-claude-code-plugins/tree/main/plugins/enterprise-security-reviewer) | awesome-claude-code-plugins | Use this agent for comprehensive B2B security assessments, enterprise compliance validation, multi-tenant security reviews, and security audit prep... | Alysson Franklin | 1.0.0 |
 | [legal-advisor](https://github.com/ccplugins/awesome-claude-code-plugins/tree/main/plugins/legal-advisor) | awesome-claude-code-plugins | Use this agent when you need legal advisory, compliance documentation, RFP response creation, and enterprise contract support for B2B applications.... | Alysson Franklin | 1.0.0 |
 | [legal-compliance-checker](https://github.com/ccplugins/awesome-claude-code-plugins/tree/main/plugins/legal-compliance-checker) | awesome-claude-code-plugins | Use this agent when reviewing terms of service, privacy policies, ensuring regulatory compliance, or handling legal requirements. This agent excels... | Michael Galpert | 1.0.0 |
+| [claude-code-hooks](https://github.com/yurukusa/claude-code-hooks) | GitHub | 16 production safety hooks for autonomous Claude Code. Blocks destructive commands, force push, secret leaks, syntax errors. 160+ hours of real operation. 61 tests. | yurukusa | 1.0.0 |
 
 ## Uncategorized
 
